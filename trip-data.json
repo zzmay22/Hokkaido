@@ -1,9 +1,9 @@
 {
   "v": 5,
-  "updatedAt": 1797765492683,
+  "updatedAt": 1797765495214,
   "doc": {
     "v": 5,
-    "updatedAt": 1797765492683,
+    "updatedAt": 1797765495214,
     "tx": {
       "bud_3_p": "機場巴士 437、JR 周遊券 2,420、JR 周遊券 2,200、富良野巴士 110、旭川公車 220、登別公車 200、札幌交通 400",
       "bud_0_v": "NT$ 24,291",
@@ -439,21 +439,21 @@
           "img": "b71ce7035379349284950c22d045f6ae"
         },
         {
-          "k": "hotel",
-          "t": "入住",
-          "h": "寄放行李與報到",
-          "s": "JR東日本大都會飯店 札幌 JR EAST HOTEL METS SAPPORO PRIMIER",
-          "q": "JR EAST HOTEL METS PREMIER SAPPORO Hokkaido",
-          "tg": [],
-          "must": 0,
-          "opt": 0
-        },
-        {
           "k": "move",
           "t": "14:55",
           "h": "旭岳纜車 → 旭川車站",
           "s": "16:33抵達",
           "q": "",
+          "tg": [],
+          "must": 0,
+          "opt": 0
+        },
+        {
+          "k": "hotel",
+          "t": "入住",
+          "h": "寄放行李與報到",
+          "s": "JR東日本大都會飯店 札幌 JR EAST HOTEL METS SAPPORO PRIMIER",
+          "q": "JR EAST HOTEL METS PREMIER SAPPORO Hokkaido",
           "tg": [],
           "must": 0,
           "opt": 0
