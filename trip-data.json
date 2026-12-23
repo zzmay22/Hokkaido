@@ -1,9 +1,9 @@
 {
   "v": 5,
-  "updatedAt": 1798013178650,
+  "updatedAt": 1798013185003,
   "doc": {
     "v": 5,
-    "updatedAt": 1798013178650,
+    "updatedAt": 1798013185003,
     "tx": {
       "bud_3_p": "機場巴士 437、JR 周遊券 2,420、JR 周遊券 2,200、富良野巴士 110、旭川公車 220、登別公車 200、札幌交通 400",
       "bud_0_v": "NT$ 24,291",
@@ -892,16 +892,6 @@
           "opt": 0
         },
         {
-          "k": "hotel",
-          "t": "入住",
-          "h": "寄放行李與報到",
-          "s": "JR INN 千歲 （ JR INN Chitose）",
-          "q": "JR INN Chitose Hokkaido",
-          "tg": [],
-          "must": 0,
-          "opt": 0
-        },
-        {
           "k": "spot",
           "t": "上午",
           "h": "円山公園",
@@ -911,6 +901,16 @@
           "must": 1,
           "opt": 0,
           "img": "img_mxzumeu6_ciwl"
+        },
+        {
+          "k": "hotel",
+          "t": "入住",
+          "h": "寄放行李與報到",
+          "s": "JR INN 千歲 （ JR INN Chitose）",
+          "q": "JR INN Chitose Hokkaido",
+          "tg": [],
+          "must": 0,
+          "opt": 0
         }
       ],
       "10": [
