@@ -1,9 +1,9 @@
 {
   "v": 5,
-  "updatedAt": 1798012521487,
+  "updatedAt": 1798012533844,
   "doc": {
     "v": 5,
-    "updatedAt": 1798012521487,
+    "updatedAt": 1798012533844,
     "tx": {
       "bud_3_p": "機場巴士 437、JR 周遊券 2,420、JR 周遊券 2,200、富良野巴士 110、旭川公車 220、登別公車 200、札幌交通 400",
       "bud_0_v": "NT$ 24,291",
@@ -609,41 +609,6 @@
               "l": "JR 機場快速"
             }
           ]
-        },
-        {
-          "k": "move",
-          "t": "14:09",
-          "h": "南小樽車站",
-          "s": "",
-          "q": "",
-          "tg": [
-            {
-              "c": "sky",
-              "l": "JR 函館本線"
-            }
-          ]
-        },
-        {
-          "k": "spot",
-          "t": "下午",
-          "h": "錢函海邊",
-          "s": "Shirokuma Coffee",
-          "q": "Shirokuma Coffee Otaru Hokkaido",
-          "tg": [],
-          "must": 0,
-          "opt": 0,
-          "img": "37affe4a43b4cdc9cdb35b31ee4f6d54"
-        },
-        {
-          "k": "spot",
-          "t": "下午",
-          "h": "堺町通",
-          "s": "小樽市區歐式建築群",
-          "q": "Sakaimachi Hondori Street Otaru",
-          "tg": [],
-          "must": 0,
-          "opt": 0,
-          "img": "07aa0786cce04e943daa9a726421c3a5"
         },
         {
           "k": "hotel",
